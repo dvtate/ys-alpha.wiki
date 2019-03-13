@@ -1,6 +1,6 @@
 YodaScript was designed as an advanced, stack-based scripting language.
 
-## Syntax
+# Syntax
 ```
 > 1 2 + print
 3
@@ -22,6 +22,8 @@ YodaScript was designed as an advanced, stack-based scripting language.
 ### Implementation [missing: links to code]
  To the interpreter there are only two things: space delimited *operators* (ie- `+`, `print`, `while`, etc.) which get processed in O(1) time, and everything else would be categorized as *tokens* (ie - `"hello world"`, `{ "hi" print }` (1 token), `$obj.mem` (2 tokens), etc.), which get evaluated in O(N) time (with N being the number of tokens in the language). This concept makes it easy to evaluate code from start to finish by checking for operators (see: CodeFeed.hpp: CodeFeed.setTok()) and looking for tokens if none are found. I like this system as it allows me to provide syntax that does what's needed to add features without causing overwhelming complexity or performance hurdles.
 
+
+... more coming soon :D 
 ## Values 
 ## References
 ## 
